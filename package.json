@@ -5,8 +5,8 @@
   "repository": "sendwithus/templates",
   "main": "gulpfile.babel.js",
   "scripts": {
-    "start": "gulp",
-    "build": "gulp build --production"
+    "start": "node init && gulp",
+    "build": "node init && gulp build --production"
   },
   "author": "sendwithus <us@sendwithus.com>",
   "license": "MIT",
